@@ -1,0 +1,63 @@
+{
+  "repository": "AI-employee-force/ai-employee-force.github.io",
+  "source_commit": "01ff3fd6848d7b603bc87ea988eff2d3043efcea",
+  "scope": "Selected original text files; not a full backup or deployable application",
+  "files": [
+    {
+      "path": "LICENSE",
+      "source_blob": "7281c5a16ff0741b3ac85b7ab54a02c1b08e97cb"
+    },
+    {
+      "path": "src/app/core/data/mock-agents.ts",
+      "source_blob": "cd10c03df77a7fbd86d506afbd3621ea99f78904"
+    },
+    {
+      "path": "src/app/core/data/templates.ts",
+      "source_blob": "3384fde05eac7b6e9d677c1b18cd9ceb76e83817"
+    },
+    {
+      "path": "src/app/core/data/mock-workspace.ts",
+      "source_blob": "548fa01af402a546de3751c6ce55cb225397eac1"
+    },
+    {
+      "path": "src/app/core/models/site.models.ts",
+      "source_blob": "2ae88e5ef82386b467be9e42ac62be8d7c40d279"
+    },
+    {
+      "path": "src/app/core/models/workspace.models.ts",
+      "source_blob": "1013a5c0de8ddbff3fee3a88b87ef1eea052ccb0"
+    },
+    {
+      "path": "src/app/core/models/billing.models.ts",
+      "source_blob": "d99493f35c3c7d60750213b571f7882ca1a66501"
+    },
+    {
+      "path": "src/app/core/constants/agent-assets.ts",
+      "source_blob": "80924cae9fda5ca4bd9fa496d68a279b1f4acf6d"
+    },
+    {
+      "path": "src/app/core/services/agent-chain.service.ts",
+      "source_blob": "487ed5785b6b0d6aadc1fb257db44e55ab7e78a8"
+    },
+    {
+      "path": "src/app/features/agents/pages/agent-directory/agent-directory.component.html",
+      "source_blob": "e14cddb8eaea2773c8b6a215f036b93fbd9c2cfc"
+    },
+    {
+      "path": "src/app/features/agents/pages/agent-profile/agent-profile.component.html",
+      "source_blob": "532d98dffb451cc829c8b869f97def13dd00fd75"
+    },
+    {
+      "path": "src/app/features/pricing/pages/pricing-page/pricing-page.component.html",
+      "source_blob": "e001e2136bb062993ab97c733deb54d706f4c102"
+    },
+    {
+      "path": "public/agent-portraits-ai-studio/README.md",
+      "source_blob": "8f43bb955bb4838338a26b0238ec08434f5e32fc"
+    },
+    {
+      "path": "public/agent-portraits-ai-unique/README.md",
+      "source_blob": "7a4dd0be849835d4d82c505a2be36575d4c93fae"
+    }
+  ]
+}
